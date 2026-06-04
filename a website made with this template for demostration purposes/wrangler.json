@@ -1,0 +1,47 @@
+{
+  "$schema": "node_modules/wrangler/config-schema.json",
+  "name": "monplaisircourtyardside",
+  "compatibility_date": "2026-05-22",
+  "compatibility_flags": ["nodejs_compat"],
+  "main": ".svelte-kit/cloudflare/_worker.js",
+  "assets": {
+    "binding": "ASSETS",
+    "directory": ".svelte-kit/cloudflare"
+  },
+  "observability": {
+    "enabled": true
+  },
+  "env": {
+    "production": {
+      "vars": {
+        "PUBLIC_SITE_URL": "https://monplaisir-cote-cour.fr",
+        "PUBLIC_SITE_NAME": "Monplaisir Côté Cour",
+        "PUBLIC_ADMIN_EMAIL": "admin@monplaisir-cote-cour.fr",
+        "AUTO_CANCEL_NO_SHOW_HOURS": "24",
+        "REMINDER_EMAIL_HOURS": "24",
+        "ENABLE_AUTOMATION": "true",
+        "NODE_ENV": "production"
+      },
+      "vars_from_file": ".env"
+    },
+    "development": {
+      "vars": {
+        "PUBLIC_SITE_URL": "http://localhost:5173",
+        "PUBLIC_SITE_NAME": "Monplaisir Côté Cour",
+        "PUBLIC_ADMIN_EMAIL": "admin@monplaisir-cote-cour.fr",
+        "AUTO_CANCEL_NO_SHOW_HOURS": "24",
+        "REMINDER_EMAIL_HOURS": "24",
+        "ENABLE_AUTOMATION": "false",
+        "NODE_ENV": "development"
+      }
+    }
+  },
+  "vars": {
+    "PUBLIC_SITE_URL": "https://monplaisir-cote-cour.fr",
+    "PUBLIC_SITE_NAME": "Monplaisir Côté Cour",
+    "PUBLIC_ADMIN_EMAIL": "admin@monplaisir-cote-cour.fr",
+    "AUTO_CANCEL_NO_SHOW_HOURS": "24",
+    "REMINDER_EMAIL_HOURS": "24",
+    "ENABLE_AUTOMATION": "true"
+  }
+}

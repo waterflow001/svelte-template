@@ -1,0 +1,809 @@
+{
+  "restaurant": {
+    "name": "Monplaisir Côté Cour",
+    "address": "64 Avenue des Frères Lumière, 69008 Lyon, France",
+    "phone": "+33 4 78 75 00 00"
+  },
+  "menu": {
+    "starters": [
+      {
+        "id": "entree-001",
+        "name": "Salade Fraîcheur",
+        "description": "Fresh mesclun salad with tomatoes, apples, and hazelnuts",
+        "price": 10.90,
+        "calories": 285,
+        "allergens": ["nuts"],
+        "vegetarian": true
+      },
+      {
+        "id": "entree-002",
+        "name": "Burrata Stracciatella Mariné",
+        "description": "Marinated burrata stracciatella with green pesto and pumpkin velouté",
+        "price": 12.90,
+        "calories": 420,
+        "allergens": ["dairy"],
+        "vegetarian": true
+      },
+      {
+        "id": "entree-003",
+        "name": "Œufs Gourmands Sauce Vin Rouge",
+        "description": "Breaded and poached eggs with homemade red wine sauce",
+        "price": 10.90,
+        "calories": 485,
+        "allergens": ["eggs", "gluten"],
+        "vegetarian": true
+      },
+      {
+        "id": "entree-004",
+        "name": "Tartine Italienne",
+        "description": "Italian-style tartine with fresh ingredients",
+        "price": 12.00,
+        "calories": 380,
+        "allergens": ["gluten", "dairy"],
+        "vegetarian": true
+      },
+      {
+        "id": "entree-005",
+        "name": "Ramequin de Tarama",
+        "description": "Tarama ramequin served with toasts",
+        "price": 9.90,
+        "calories": 320,
+        "allergens": ["fish", "gluten"],
+        "vegetarian": false
+      }
+    ],
+    "salads": [
+      {
+        "id": "salad-001",
+        "name": "Salade César du MCC",
+        "description": "Romaine lettuce, peanuts, diced apples, Grana Padano, and crispy breaded chicken strips",
+        "price": 15.90,
+        "calories": 520,
+        "allergens": ["dairy", "gluten", "nuts"],
+        "vegetarian": false
+      },
+      {
+        "id": "salad-002",
+        "name": "Salade de Chèvre aux Amandes",
+        "description": "Goat cheese salad with almonds and mixed greens",
+        "price": 14.90,
+        "calories": 450,
+        "allergens": ["dairy", "nuts"],
+        "vegetarian": true
+      },
+      {
+        "id": "salad-003",
+        "name": "Salade de Rigatoni aux Crevettes",
+        "description": "Rigatoni pasta salad with shrimp",
+        "price": 16.90,
+        "calories": 580,
+        "allergens": ["gluten", "shellfish"],
+        "vegetarian": false
+      }
+    ],
+    "flammekueche": [
+      {
+        "id": "flam-001",
+        "name": "Flammekueche Classique",
+        "description": "Traditional Alsatian flammekueche with bacon and oregano",
+        "price": 9.90,
+        "calories": 650,
+        "allergens": ["gluten", "dairy"],
+        "vegetarian": false
+      },
+      {
+        "id": "flam-002",
+        "name": "Flammekueche Forestière",
+        "description": "Flammekueche with bacon, mushrooms, and oregano",
+        "price": 9.90,
+        "calories": 680,
+        "allergens": ["gluten", "dairy"],
+        "vegetarian": false
+      },
+      {
+        "id": "flam-003",
+        "name": "Flammekueche Norvégienne",
+        "description": "Flammekueche with salmon and homemade green pesto",
+        "price": 10.90,
+        "calories": 720,
+        "allergens": ["gluten", "dairy", "fish"],
+        "vegetarian": false
+      },
+      {
+        "id": "flam-004",
+        "name": "Flammekueche Chèvre-Miel",
+        "description": "Flammekueche with goat cheese, honey, and Provence herbs",
+        "price": 10.90,
+        "calories": 695,
+        "allergens": ["gluten", "dairy"],
+        "vegetarian": true
+      },
+      {
+        "id": "flam-005",
+        "name": "Flammekueche Végétarienne",
+        "description": "Flammekueche with confit vegetables, mushrooms, and green pesto",
+        "price": 10.90,
+        "calories": 640,
+        "allergens": ["gluten", "dairy"],
+        "vegetarian": true
+      }
+    ],
+    "mainCourses": {
+      "meat": [
+        {
+          "id": "meat-001",
+          "name": "Confit de Bœuf Bourguignon",
+          "description": "Slow-cooked beef bourguignon style with mashed potatoes and red wine sauce",
+          "price": 19.90,
+          "calories": 780,
+          "allergens": ["dairy"],
+          "vegetarian": false
+        },
+        {
+          "id": "meat-002",
+          "name": "Suprême de Poulet Jaune",
+          "description": "Low-temperature cooked yellow chicken breast with homemade mashed potatoes and forestière sauce",
+          "price": 19.90,
+          "calories": 720,
+          "allergens": ["dairy"],
+          "vegetarian": false
+        },
+        {
+          "id": "meat-003",
+          "name": "Tartare de Bœuf",
+          "description": "Knife-cut beef tartare butcher style, served with fries and salad",
+          "price": 18.90,
+          "calories": 650,
+          "allergens": [],
+          "vegetarian": false
+        },
+        {
+          "id": "meat-004",
+          "name": "Magret de Canard",
+          "description": "Duck breast with homemade mashed potatoes and pear elixir",
+          "price": 24.90,
+          "calories": 850,
+          "allergens": ["dairy"],
+          "vegetarian": false
+        },
+        {
+          "id": "meat-005",
+          "name": "Souris d'Agneau",
+          "description": "Lamb shank with mashed potatoes, dried fruit crumble, and spiced jus",
+          "price": 23.90,
+          "calories": 820,
+          "allergens": ["dairy", "nuts"],
+          "vegetarian": false
+        },
+        {
+          "id": "meat-006",
+          "name": "Pavé de Bœuf Rossini",
+          "description": "180g Rossini-style beef steak with chef's creamy rice, crumble, and lemon sorbet",
+          "price": 19.90,
+          "calories": 890,
+          "allergens": ["dairy"],
+          "vegetarian": false
+        },
+        {
+          "id": "meat-007",
+          "name": "Steak de Bœuf Sauce Béarnaise",
+          "description": "Beef steak with béarnaise sauce and fries",
+          "price": 18.90,
+          "calories": 820,
+          "allergens": ["eggs", "dairy"],
+          "vegetarian": false
+        },
+        {
+          "id": "meat-008",
+          "name": "Filet de Volaille au Paprika",
+          "description": "Paprika chicken fillet with seasonal vegetables",
+          "price": 17.90,
+          "calories": 680,
+          "allergens": [],
+          "vegetarian": false
+        }
+      ],
+      "fish": [
+        {
+          "id": "fish-001",
+          "name": "Tartare de Saumon MCC",
+          "description": "House-style marinated and seasoned salmon tartare, served with fries and salad",
+          "price": 18.90,
+          "calories": 580,
+          "allergens": ["fish"],
+          "vegetarian": false
+        },
+        {
+          "id": "fish-002",
+          "name": "Gambas Croquantes Yuzu",
+          "description": "Yuzu-marinated crispy prawns with creamy rice and chef's mayonnaise",
+          "price": 18.90,
+          "calories": 620,
+          "allergens": ["shellfish", "eggs"],
+          "vegetarian": false
+        },
+        {
+          "id": "fish-003",
+          "name": "Riz aux Crevettes Tempura",
+          "description": "Creamy rice with tempura shrimp",
+          "price": 17.90,
+          "calories": 680,
+          "allergens": ["shellfish", "gluten"],
+          "vegetarian": false
+        },
+        {
+          "id": "fish-004",
+          "name": "Daurade Royale",
+          "description": "Royal sea bream with seasonal vegetables",
+          "price": 21.90,
+          "calories": 520,
+          "allergens": ["fish"],
+          "vegetarian": false
+        },
+        {
+          "id": "fish-005",
+          "name": "Filet de Cabillaud Pané Maison",
+          "description": "Home-breaded cod fillet with fries",
+          "price": 17.90,
+          "calories": 650,
+          "allergens": ["fish", "gluten"],
+          "vegetarian": false
+        },
+        {
+          "id": "fish-006",
+          "name": "Beignets de Calamars Sauce Béarnaise",
+          "description": "Calamari fritters with béarnaise sauce",
+          "price": 16.90,
+          "calories": 580,
+          "allergens": ["shellfish", "gluten", "eggs"],
+          "vegetarian": false
+        }
+      ],
+      "vegetarian": [
+        {
+          "id": "veg-001",
+          "name": "Agnolotti Forestière",
+          "description": "Forestière-flavored agnolotti with vegetables gratinéed with mozzarella",
+          "price": 16.90,
+          "calories": 720,
+          "allergens": ["gluten", "dairy", "eggs"],
+          "vegetarian": true
+        },
+        {
+          "id": "veg-002",
+          "name": "Butternut Rôti",
+          "description": "Roasted butternut squash with parmesan, butternut velouté, and waffle croutons",
+          "price": 15.90,
+          "calories": 480,
+          "allergens": ["dairy", "gluten"],
+          "vegetarian": true
+        },
+        {
+          "id": "veg-003",
+          "name": "Gaufre Salée Burrata",
+          "description": "Savory waffle with burrata stracciatella, served with fries or red cabbage",
+          "price": 15.90,
+          "calories": 750,
+          "allergens": ["gluten", "dairy", "eggs"],
+          "vegetarian": true
+        },
+        {
+          "id": "veg-004",
+          "name": "Polenta aux Légumes",
+          "description": "Creamy polenta with seasonal vegetables",
+          "price": 14.90,
+          "calories": 520,
+          "allergens": ["dairy"],
+          "vegetarian": true
+        }
+      ],
+      "burgers": [
+        {
+          "id": "burger-001",
+          "name": "Burger MonPlaisir",
+          "description": "House signature burger since 2011 with onion compote, bacon, potato galette, and homemade fries",
+          "price": 17.90,
+          "calories": 920,
+          "allergens": ["gluten", "dairy", "eggs"],
+          "vegetarian": false
+        }
+      ]
+    },
+    "desserts": [
+      {
+        "id": "dessert-001",
+        "name": "Île Flottante aux Éclats de Nougatine",
+        "description": "Classic floating island with nougatine pieces",
+        "price": 8.90,
+        "calories": 380,
+        "allergens": ["eggs", "dairy", "nuts"],
+        "vegetarian": true
+      },
+      {
+        "id": "dessert-002",
+        "name": "Café Gourmand",
+        "description": "Gourmet coffee with a selection of mini desserts",
+        "price": 8.90,
+        "calories": 450,
+        "allergens": ["dairy", "gluten", "eggs"],
+        "vegetarian": true
+      },
+      {
+        "id": "dessert-003",
+        "name": "Soufflé Glacé aux Agrumes et Grand Marnier",
+        "description": "Frozen citrus and Grand Marnier soufflé",
+        "price": 8.90,
+        "calories": 420,
+        "allergens": ["eggs", "dairy", "alcohol"],
+        "vegetarian": true
+      },
+      {
+        "id": "dessert-004",
+        "name": "Royal Café by MCC",
+        "description": "Baileys with vanilla ice cream, whipped cream, and coffee",
+        "price": 6.90,
+        "calories": 380,
+        "allergens": ["dairy", "alcohol"],
+        "vegetarian": true
+      },
+      {
+        "id": "dessert-005",
+        "name": "Gaufre Liégeoise et Sauce Chocolat",
+        "description": "Liège waffle with chocolate sauce",
+        "price": 8.90,
+        "calories": 520,
+        "allergens": ["gluten", "dairy", "eggs"],
+        "vegetarian": true
+      },
+      {
+        "id": "dessert-006",
+        "name": "Glaces 2 Boules",
+        "description": "Two scoops of artisanal ice cream",
+        "price": 4.90,
+        "calories": 280,
+        "allergens": ["dairy"],
+        "vegetarian": true
+      },
+      {
+        "id": "dessert-007",
+        "name": "Glaces 3 Boules",
+        "description": "Three scoops of artisanal ice cream",
+        "price": 6.90,
+        "calories": 420,
+        "allergens": ["dairy"],
+        "vegetarian": true
+      },
+      {
+        "id": "dessert-008",
+        "name": "Brioche Pain Perdu Tatin",
+        "description": "Tatin-style French toast brioche",
+        "price": 8.90,
+        "calories": 480,
+        "allergens": ["gluten", "dairy", "eggs"],
+        "vegetarian": true
+      },
+      {
+        "id": "dessert-009",
+        "name": "Crème Brûlée Éclats de M&M's",
+        "description": "Crème brûlée with M&M's pieces",
+        "price": 8.90,
+        "calories": 420,
+        "allergens": ["dairy", "eggs"],
+        "vegetarian": true
+      },
+      {
+        "id": "dessert-010",
+        "name": "Maxi Pavlova by MCC",
+        "description": "Large pavlova with fresh fruits and cream",
+        "price": 10.90,
+        "calories": 520,
+        "allergens": ["eggs", "dairy"],
+        "vegetarian": true
+      },
+      {
+        "id": "dessert-011",
+        "name": "Profiteroles Revisitées",
+        "description": "Reimagined profiteroles with Nutella cream",
+        "price": 8.90,
+        "calories": 480,
+        "allergens": ["gluten", "dairy", "eggs", "nuts"],
+        "vegetarian": true
+      },
+      {
+        "id": "dessert-012",
+        "name": "Cheesecake aux Fruits",
+        "description": "Fruit cheesecake with seasonal fruits",
+        "price": 8.90,
+        "calories": 450,
+        "allergens": ["dairy", "gluten", "eggs"],
+        "vegetarian": true
+      },
+      {
+        "id": "dessert-013",
+        "name": "Mousse au Chocolat",
+        "description": "Rich chocolate mousse",
+        "price": 7.90,
+        "calories": 380,
+        "allergens": ["dairy", "eggs"],
+        "vegetarian": true
+      },
+      {
+        "id": "dessert-014",
+        "name": "Salade de Fruits",
+        "description": "Fresh fruit salad",
+        "price": 6.90,
+        "calories": 180,
+        "allergens": [],
+        "vegetarian": true
+      },
+      {
+        "id": "dessert-015",
+        "name": "Fromage Blanc à la Crème",
+        "description": "Creamy white cheese",
+        "price": 6.90,
+        "calories": 220,
+        "allergens": ["dairy"],
+        "vegetarian": true
+      }
+    ],
+    "drinks": {
+      "cocktails": [
+        {
+          "id": "drink-cocktail-001",
+          "name": "Cocktail Maison",
+          "description": "White rum, orange juice, apple juice, grenadine",
+          "price": 4.00,
+          "calories": 180,
+          "alcoholic": true
+        },
+        {
+          "id": "drink-cocktail-002",
+          "name": "Cocktail Maison Sans Alcool",
+          "description": "Non-alcoholic house cocktail",
+          "price": 3.50,
+          "calories": 120,
+          "alcoholic": false
+        },
+        {
+          "id": "drink-cocktail-003",
+          "name": "Mojito",
+          "description": "Rum, fresh mint, Perrier, lime",
+          "price": 7.50,
+          "calories": 165,
+          "alcoholic": true
+        },
+        {
+          "id": "drink-cocktail-004",
+          "name": "Chantaco",
+          "description": "Tequila, gin, apple juice, cane sugar",
+          "price": 7.00,
+          "calories": 195,
+          "alcoholic": true
+        },
+        {
+          "id": "drink-cocktail-005",
+          "name": "Le Spécial Corsaire",
+          "description": "Kahlua, cognac, milk",
+          "price": 7.00,
+          "calories": 220,
+          "alcoholic": true
+        }
+      ],
+      "aperitifs": [
+        {
+          "id": "drink-apero-001",
+          "name": "Coupe de Champagne",
+          "description": "Louis Casters champagne",
+          "price": 6.50,
+          "calories": 95,
+          "alcoholic": true
+        },
+        {
+          "id": "drink-apero-002",
+          "name": "Kir",
+          "description": "White wine with cassis",
+          "price": 3.50,
+          "calories": 120,
+          "alcoholic": true
+        },
+        {
+          "id": "drink-apero-003",
+          "name": "Ricard/Pastis",
+          "description": "Anise aperitif",
+          "price": 3.50,
+          "calories": 85,
+          "alcoholic": true
+        },
+        {
+          "id": "drink-apero-004",
+          "name": "Gin/Vodka/Tequila/Whisky",
+          "description": "Premium spirits",
+          "price": 6.50,
+          "calories": 105,
+          "alcoholic": true
+        },
+        {
+          "id": "drink-apero-005",
+          "name": "Martini/Campari/Suze",
+          "description": "Classic aperitifs",
+          "price": 4.50,
+          "calories": 110,
+          "alcoholic": true
+        }
+      ],
+      "beers": {
+        "draft": [
+          {
+            "id": "beer-draft-001",
+            "name": "Kronenbourg 25cl",
+            "description": "Blonde lager beer",
+            "price": 3.00,
+            "calories": 105,
+            "alcoholic": true,
+            "volume": "25cl"
+          },
+          {
+            "id": "beer-draft-002",
+            "name": "Kronenbourg 50cl",
+            "description": "Blonde lager beer",
+            "price": 5.50,
+            "calories": 210,
+            "alcoholic": true,
+            "volume": "50cl"
+          },
+          {
+            "id": "beer-draft-003",
+            "name": "1664 Blanche 25cl",
+            "description": "White beer, smooth and light",
+            "price": 3.50,
+            "calories": 115,
+            "alcoholic": true,
+            "volume": "25cl"
+          },
+          {
+            "id": "beer-draft-004",
+            "name": "1664 Blanche 50cl",
+            "description": "White beer, smooth and light",
+            "price": 6.00,
+            "calories": 230,
+            "alcoholic": true,
+            "volume": "50cl"
+          },
+          {
+            "id": "beer-draft-005",
+            "name": "Picon Bière 25cl",
+            "description": "Beer with Picon aperitif",
+            "price": 3.50,
+            "calories": 125,
+            "alcoholic": true,
+            "volume": "25cl"
+          }
+        ],
+        "bottle": [
+          {
+            "id": "beer-bottle-001",
+            "name": "Desperados 33cl",
+            "description": "Beer with tequila flavor",
+            "price": 5.50,
+            "calories": 185,
+            "alcoholic": true,
+            "volume": "33cl"
+          },
+          {
+            "id": "beer-bottle-002",
+            "name": "Leffe Blonde 33cl",
+            "description": "Belgian abbey beer",
+            "price": 5.50,
+            "calories": 165,
+            "alcoholic": true,
+            "volume": "33cl"
+          },
+          {
+            "id": "beer-bottle-003",
+            "name": "Wilsort Brune 33cl",
+            "description": "Brown beer",
+            "price": 5.50,
+            "calories": 175,
+            "alcoholic": true,
+            "volume": "33cl"
+          }
+        ]
+      },
+      "softDrinks": [
+        {
+          "id": "soft-001",
+          "name": "Coca-Cola/Cola Light/Perrier 33cl",
+          "description": "Soft drinks",
+          "price": 3.50,
+          "calories": 140,
+          "alcoholic": false
+        },
+        {
+          "id": "soft-002",
+          "name": "Orangina 25cl",
+          "description": "Orange soda",
+          "price": 3.50,
+          "calories": 110,
+          "alcoholic": false
+        },
+        {
+          "id": "soft-003",
+          "name": "Limonade 25cl",
+          "description": "Lemon soda",
+          "price": 2.80,
+          "calories": 95,
+          "alcoholic": false
+        },
+        {
+          "id": "soft-004",
+          "name": "Diabolo 25cl",
+          "description": "Lemonade with syrup",
+          "price": 3.00,
+          "calories": 105,
+          "alcoholic": false
+        },
+        {
+          "id": "soft-005",
+          "name": "Ice Tea 25cl",
+          "description": "Iced tea",
+          "price": 3.50,
+          "calories": 90,
+          "alcoholic": false
+        }
+      ],
+      "juices": [
+        {
+          "id": "juice-001",
+          "name": "Jus d'Orange/Pomme/Tomate/Fraise/Poire/Banane/Abricot/Ananas 25cl",
+          "description": "Fresh fruit juices",
+          "price": 3.50,
+          "calories": 110,
+          "alcoholic": false
+        }
+      ],
+      "water": [
+        {
+          "id": "water-001",
+          "name": "Evian/Badoit/San Pellegrino 50cl",
+          "description": "Mineral water",
+          "price": 3.00,
+          "calories": 0,
+          "alcoholic": false
+        },
+        {
+          "id": "water-002",
+          "name": "Evian/Badoit/San Pellegrino 1L",
+          "description": "Mineral water",
+          "price": 4.50,
+          "calories": 0,
+          "alcoholic": false
+        }
+      ]
+    },
+    "formulas": {
+      "lunch": [
+        {
+          "id": "formula-lunch-001",
+          "name": "Formule Pro",
+          "description": "Fish OR meat + gourmet coffee (Monday-Friday lunch)",
+          "price": 9.90,
+          "calories": 750,
+          "available": "Weekday lunch only"
+        },
+        {
+          "id": "formula-lunch-002",
+          "name": "Formule Bureau",
+          "description": "Starter + Main OR Main + Dessert",
+          "price": 12.50,
+          "calories": 900,
+          "available": "Weekday lunch only"
+        },
+        {
+          "id": "formula-lunch-003",
+          "name": "Plat du Jour",
+          "description": "Daily special",
+          "price": 9.00,
+          "calories": 700,
+          "available": "Lunch daily"
+        },
+        {
+          "id": "formula-lunch-004",
+          "name": "Buffet à Volonté",
+          "description": "All-you-can-eat buffet",
+          "price": 12.30,
+          "calories": 850,
+          "available": "Lunch only"
+        }
+      ],
+      "special": [
+        {
+          "id": "formula-special-001",
+          "name": "Menu Saint-Valentin",
+          "description": "1 starter + 1 main + 1 dessert (Valentine's Day special)",
+          "price": 25.00,
+          "calories": 1200,
+          "available": "February 14"
+        },
+        {
+          "id": "formula-special-002",
+          "name": "Menu Nouvel An",
+          "description": "3 starters + 3 mains + 3 desserts (New Year's Eve)",
+          "price": 59.90,
+          "calories": 2500,
+          "available": "December 31"
+        },
+        {
+          "id": "formula-special-003",
+          "name": "Menu de Pâques",
+          "description": "Special Easter menu",
+          "price": 29.90,
+          "calories": 1400,
+          "available": "Easter"
+        }
+      ]
+    },
+    "kidsMenu": [
+      {
+        "id": "kids-001",
+        "name": "Menu des Gones",
+        "description": "Choice of: Nuggets & Fries, Steak & Fries, or Burger & Fries + Ice cream (vanilla, strawberry, or chocolate)",
+        "price": 7.00,
+        "calories": 650,
+        "age": "Children under 12",
+        "free": "Tuesdays with 2 paying adults"
+      }
+    ],
+    "seafoodPlatters": [
+      {
+        "id": "seafood-001",
+        "name": "Plateau Surcouf",
+        "description": "15 oysters, 15 shrimp, 18 whelks, 9 spider crabs, 9 Spanish mussels, 2 half-spiders, 2 half-lobsters",
+        "price": 86.00,
+        "servings": "2-3 people",
+        "calories": 1200
+      },
+      {
+        "id": "seafood-002",
+        "name": "Plateau du Mareyeur",
+        "description": "8 oysters, 6 pink shrimp, 9 whelks, 6 almonds, 6 Spanish mussels, 1/2 crab, 1/2 lobster",
+        "price": 45.00,
+        "servings": "1-2 people",
+        "calories": 650
+      },
+      {
+        "id": "seafood-003",
+        "name": "Plateau du Corsaire",
+        "description": "5 oysters, 6 pink shrimp, 6 whelks, 4 almonds, 4 Spanish mussels, 1/2 crab with mayo",
+        "price": 29.50,
+        "servings": "1 person",
+        "calories": 480
+      }
+    ],
+    "weeklySpecials": {
+      "tuesday": {
+        "name": "Mardis des Gones",
+        "description": "Children's menu FREE with 2 paying adults + animations",
+        "price": 0,
+        "day": "Tuesday"
+      },
+      "wednesday": {
+        "name": "Pêche aux Moules",
+        "description": "All-you-can-eat mussels",
+        "price": 14.50,
+        "day": "Wednesday"
+      },
+      "thursday": {
+        "name": "Flamm' je vous aime",
+        "description": "Flammekueche specials",
+        "price": 9.90,
+        "day": "Thursday"
+      },
+      "thursdayEvening": {
+        "name": "Moules à Volonté",
+        "description": "All-you-can-eat mussels before 10 PM",
+        "price": 14.50,
+        "day": "Thursday evening"
+      }
+    }
+  }
+}
